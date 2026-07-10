@@ -1,0 +1,52 @@
+{
+  "@@locale": "ar",
+  
+  "appTitle": "ميزان",
+  
+  "name": "الاسم الكامل",
+  "email": "البريد الالكتروني",
+  "monthlySalary": "الدخل الشهري",
+  "bankBalance": "الرصيد في البنك",
+  "chooseCountry": "اختر دولتك",
+  "register": "تسجيل الدخول",
+  
+  "fieldRequired": "يجب ادخال بيانات في هذا المكان",
+  "validationErrorMsg": "يجب ادخال رقم في هذا المكان",
+  "enterNumberErrorMsg": "من فضلك ادخل رقم",
+  
+  "welcome": "أهلا بك في الميزان يا {username}",
+  "@welcome": {
+    "placeholders": {
+      "username": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "currencyConverter": "حساب تحويل العملات الي الدولار",
+  "installments": "عرض الاقساط ومواعيدها",
+  "expenseManagement": "تنظيم المصروفات بالنسبه لدخلك الشهري",
+  "personalData": "البيانات الشخصيه",
+  
+  "currencyConverterDesc": "في هذه الغرفه يمكنك تحويل العملات الي قيمتها الدولاريه",
+  "chooseCurrency": "اختر العمله المراد تحويلها",
+  "enterAmount": "أدخل المبلغ",
+  "convert": "تحويل",
+  
+  "noInstallments": "ليس لديك اى قسط بعد",
+  "addMonthlyInstallment": "اضافة القسط الشهري",
+  "dueDate": "الميعاد",
+  "notes": "ملاحظات",
+  "add": "اضافة",
+  "cancel": "الغاء",
+  
+  "expensePageDesc": "في هذه الصفحه يتم عرض أفضل نسبه لتنظيم المصروفات من خلال مرتبك",
+  "fixedExpenses": "مصروفاتك الاساسيه الثابته",
+  "variableExpenses": "المصروفات الشخصيه المتغيره",
+  "savings": "الادخارات والاستثمارات",
+  
+  "editPersonalData": "تعديل البيانات الشخصيه",
+  "edit": "تعديل",
+  "save": "حفظ",
+  "logout": "تسجيل خروج"
+}
